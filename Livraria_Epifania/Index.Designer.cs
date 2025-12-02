@@ -49,12 +49,20 @@
             Input4 = new TextBox();
             label5 = new Label();
             Input5 = new TextBox();
-            label6 = new Label();
-            Input6 = new TextBox();
+            label10 = new Label();
+            textBox1 = new TextBox();
             label7 = new Label();
             Input7 = new ComboBox();
+            label11 = new Label();
+            textBox2 = new TextBox();
+            label12 = new Label();
+            textBox3 = new TextBox();
+            label6 = new Label();
+            Input6 = new TextBox();
             label8 = new Label();
             Input8 = new ComboBox();
+            label13 = new Label();
+            textBox4 = new TextBox();
             label9 = new Label();
             comboBox1 = new ComboBox();
             Label_Title = new Label();
@@ -63,14 +71,6 @@
             btn_Consultar = new Button();
             btn_Limpar = new Button();
             dataGridView = new DataGridView();
-            label10 = new Label();
-            textBox1 = new TextBox();
-            label11 = new Label();
-            textBox2 = new TextBox();
-            label12 = new Label();
-            textBox3 = new TextBox();
-            label13 = new Label();
-            textBox4 = new TextBox();
             ((System.ComponentModel.ISupportInitialize)Home_Title).BeginInit();
             tableLayoutPanel1.SuspendLayout();
             panel_Acoes.SuspendLayout();
@@ -145,6 +145,7 @@
             header.Name = "header";
             header.Size = new Size(1366, 108);
             header.TabIndex = 0;
+            header.Paint += header_Paint;
             // 
             // tableLayoutPanel1
             // 
@@ -328,25 +329,24 @@
             Input5.Size = new Size(283, 23);
             Input5.TabIndex = 10;
             // 
-            // label6
+            // label10
             // 
-            label6.AutoSize = true;
-            label6.Location = new Point(3, 290);
-            label6.MaximumSize = new Size(59, 23);
-            label6.MinimumSize = new Size(59, 23);
-            label6.Name = "label6";
-            label6.Size = new Size(59, 23);
-            label6.TabIndex = 13;
-            label6.Text = "Rua:";
-            label6.TextAlign = ContentAlignment.MiddleRight;
+            label10.AutoSize = true;
+            label10.Location = new Point(3, 174);
+            label10.MaximumSize = new Size(59, 23);
+            label10.MinimumSize = new Size(59, 23);
+            label10.Name = "label10";
+            label10.Size = new Size(59, 23);
+            label10.TabIndex = 23;
+            label10.Text = "CPF:";
+            label10.TextAlign = ContentAlignment.MiddleRight;
             // 
-            // Input6
+            // textBox1
             // 
-            Input6.Location = new Point(68, 293);
-            Input6.Multiline = true;
-            Input6.Name = "Input6";
-            Input6.Size = new Size(283, 20);
-            Input6.TabIndex = 12;
+            textBox1.Location = new Point(68, 177);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(283, 23);
+            textBox1.TabIndex = 22;
             // 
             // label7
             // 
@@ -369,6 +369,64 @@
             Input7.Size = new Size(283, 23);
             Input7.TabIndex = 16;
             // 
+            // label11
+            // 
+            label11.AutoSize = true;
+            label11.Location = new Point(3, 232);
+            label11.MaximumSize = new Size(59, 23);
+            label11.MinimumSize = new Size(59, 23);
+            label11.Name = "label11";
+            label11.Size = new Size(59, 23);
+            label11.TabIndex = 25;
+            label11.Text = "Cidade:";
+            label11.TextAlign = ContentAlignment.MiddleRight;
+            // 
+            // textBox2
+            // 
+            textBox2.Location = new Point(68, 235);
+            textBox2.Name = "textBox2";
+            textBox2.Size = new Size(283, 23);
+            textBox2.TabIndex = 24;
+            // 
+            // label12
+            // 
+            label12.AutoSize = true;
+            label12.Location = new Point(3, 261);
+            label12.MaximumSize = new Size(59, 23);
+            label12.MinimumSize = new Size(59, 23);
+            label12.Name = "label12";
+            label12.Size = new Size(59, 23);
+            label12.TabIndex = 27;
+            label12.Text = "Bairro:";
+            label12.TextAlign = ContentAlignment.MiddleRight;
+            // 
+            // textBox3
+            // 
+            textBox3.Location = new Point(68, 264);
+            textBox3.Name = "textBox3";
+            textBox3.Size = new Size(283, 23);
+            textBox3.TabIndex = 26;
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Location = new Point(3, 290);
+            label6.MaximumSize = new Size(59, 23);
+            label6.MinimumSize = new Size(59, 23);
+            label6.Name = "label6";
+            label6.Size = new Size(59, 23);
+            label6.TabIndex = 13;
+            label6.Text = "Rua:";
+            label6.TextAlign = ContentAlignment.MiddleRight;
+            // 
+            // Input6
+            // 
+            Input6.Location = new Point(68, 293);
+            Input6.Multiline = true;
+            Input6.Name = "Input6";
+            Input6.Size = new Size(283, 20);
+            Input6.TabIndex = 12;
+            // 
             // label8
             // 
             label8.AutoSize = true;
@@ -390,6 +448,26 @@
             Input8.Size = new Size(53, 23);
             Input8.Sorted = true;
             Input8.TabIndex = 18;
+            // 
+            // label13
+            // 
+            label13.AutoSize = true;
+            label13.Location = new Point(127, 316);
+            label13.MaximumSize = new Size(0, 23);
+            label13.MinimumSize = new Size(59, 23);
+            label13.Name = "label13";
+            label13.Size = new Size(87, 23);
+            label13.TabIndex = 29;
+            label13.Text = "Complemento:";
+            label13.TextAlign = ContentAlignment.MiddleRight;
+            // 
+            // textBox4
+            // 
+            textBox4.Location = new Point(220, 319);
+            textBox4.Multiline = true;
+            textBox4.Name = "textBox4";
+            textBox4.Size = new Size(125, 20);
+            textBox4.TabIndex = 28;
             // 
             // label9
             // 
@@ -501,83 +579,6 @@
             dataGridView.Size = new Size(611, 664);
             dataGridView.TabIndex = 0;
             dataGridView.Click += DataLink;
-            // 
-            // label10
-            // 
-            label10.AutoSize = true;
-            label10.Location = new Point(3, 174);
-            label10.MaximumSize = new Size(59, 23);
-            label10.MinimumSize = new Size(59, 23);
-            label10.Name = "label10";
-            label10.Size = new Size(59, 23);
-            label10.TabIndex = 23;
-            label10.Text = "CPF:";
-            label10.TextAlign = ContentAlignment.MiddleRight;
-            // 
-            // textBox1
-            // 
-            textBox1.Location = new Point(68, 177);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(283, 23);
-            textBox1.TabIndex = 22;
-            // 
-            // label11
-            // 
-            label11.AutoSize = true;
-            label11.Location = new Point(3, 232);
-            label11.MaximumSize = new Size(59, 23);
-            label11.MinimumSize = new Size(59, 23);
-            label11.Name = "label11";
-            label11.Size = new Size(59, 23);
-            label11.TabIndex = 25;
-            label11.Text = "Cidade:";
-            label11.TextAlign = ContentAlignment.MiddleRight;
-            // 
-            // textBox2
-            // 
-            textBox2.Location = new Point(68, 235);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(283, 23);
-            textBox2.TabIndex = 24;
-            // 
-            // label12
-            // 
-            label12.AutoSize = true;
-            label12.Location = new Point(3, 261);
-            label12.MaximumSize = new Size(59, 23);
-            label12.MinimumSize = new Size(59, 23);
-            label12.Name = "label12";
-            label12.Size = new Size(59, 23);
-            label12.TabIndex = 27;
-            label12.Text = "Bairro:";
-            label12.TextAlign = ContentAlignment.MiddleRight;
-            // 
-            // textBox3
-            // 
-            textBox3.Location = new Point(68, 264);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(283, 23);
-            textBox3.TabIndex = 26;
-            // 
-            // label13
-            // 
-            label13.AutoSize = true;
-            label13.Location = new Point(127, 316);
-            label13.MaximumSize = new Size(0, 23);
-            label13.MinimumSize = new Size(59, 23);
-            label13.Name = "label13";
-            label13.Size = new Size(87, 23);
-            label13.TabIndex = 29;
-            label13.Text = "Complemento:";
-            label13.TextAlign = ContentAlignment.MiddleRight;
-            // 
-            // textBox4
-            // 
-            textBox4.Location = new Point(220, 319);
-            textBox4.Multiline = true;
-            textBox4.Name = "textBox4";
-            textBox4.Size = new Size(125, 20);
-            textBox4.TabIndex = 28;
             // 
             // Index
             // 

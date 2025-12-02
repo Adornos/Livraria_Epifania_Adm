@@ -16,7 +16,6 @@ namespace Livraria_Epifania
             href_Editora_Click(sender, e);
         }
 
-        // LINKS
 
 
         private void href_Editora_Click(object sender, EventArgs e)
@@ -224,6 +223,11 @@ namespace Livraria_Epifania
         }
 
         private void flowLayoutPanel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void header_Paint(object sender, PaintEventArgs e)
         {
 
         }
